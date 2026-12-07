@@ -24,9 +24,9 @@
     "NOTICE"
   ],
   "scripts": {
-    "build": "npm run build:cjs && npm run build:esm && node ../../scripts/write-package-types.cjs",
-    "build:cjs": "tsc -p tsconfig.cjs.json",
-    "build:esm": "tsc -p tsconfig.esm.json",
+    "build": "node init && npm run build:cjs && npm run build:esm && node ../../scripts/write-package-types.cjs",
+    "build:cjs": "node init && tsc -p tsconfig.cjs.json",
+    "build:esm": "node init && tsc -p tsconfig.esm.json",
     "typecheck": "tsc --noEmit",
     "test": "vitest run"
   },

@@ -51,6 +51,8 @@ llm = ChatOpenAI(model="gpt-4o-mini", temperature=0)
 
 from langchain.prompts import PromptTemplate
 
+import utils.transport
+import utils.session
 prompt = PromptTemplate.from_template(
     "You are a helpful assistant with access to GitHub.\n\n"
     "Tools: {tools}\nTool names: {tool_names}\n\n"

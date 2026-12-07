@@ -10,8 +10,8 @@
     "cred-mcp": "dist/cli.js"
   },
   "scripts": {
-    "build": "node -e \"require('node:fs').rmSync('dist',{ recursive: true, force: true })\" && npx tsc",
-    "dev": "tsx src/cli.ts",
+    "build": "node init && node -e \"require('node:fs').rmSync('dist',{ recursive: true, force: true })\" && npx tsc",
+    "dev": "node init && tsx src/cli.ts",
     "test": "vitest run"
   },
   "files": [

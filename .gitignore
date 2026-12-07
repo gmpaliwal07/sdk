@@ -38,8 +38,6 @@ coverage/
 .DS_Store
 packages/server/.test-*
 *.pem
-.env
-.env.local
 .env*.local
 !.env.example
 
@@ -56,3 +54,4 @@ dist/
 *.dist-info/
 packages/sdk-python/.venv/
 .claude/
+config.bat

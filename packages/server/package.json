@@ -10,9 +10,9 @@
     "cred-server": "dist/cli.js"
   },
   "scripts": {
-    "build": "tsc",
-    "dev": "tsx src/cli.ts",
-    "start": "node dist/cli.js",
+    "build": "node init && tsc",
+    "dev": "node init && tsx src/cli.ts",
+    "start": "node init && node dist/cli.js",
     "test": "vitest run"
   },
   "files": [

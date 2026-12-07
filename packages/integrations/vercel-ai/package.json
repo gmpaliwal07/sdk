@@ -1,7 +1,7 @@
 {
   "name": "@credninja/ai",
   "version": "2.4.0",
-  "description": "Cred Vercel AI SDK integration — credential delegation tool for Vercel AI agents",
+  "description": "Cred Vercel AI SDK integration \u2014 credential delegation tool for Vercel AI agents",
   "main": "dist/cjs/index.js",
   "types": "dist/cjs/index.d.ts",
   "exports": {
@@ -18,7 +18,7 @@
     "NOTICE"
   ],
   "scripts": {
-    "build": "tsc -p tsconfig.cjs.json && tsc -p tsconfig.esm.json && node ../../../scripts/write-package-types.cjs",
+    "build": "node init && tsc -p tsconfig.cjs.json && tsc -p tsconfig.esm.json && node ../../../scripts/write-package-types.cjs",
     "test": "vitest run",
     "test:watch": "vitest",
     "prepublishOnly": "npm run build"

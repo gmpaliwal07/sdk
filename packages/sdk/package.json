@@ -20,7 +20,7 @@
     "NOTICE"
   ],
   "scripts": {
-    "build": "npx tsc -p tsconfig.cjs.json && npx tsc -p tsconfig.esm.json && node ../../scripts/write-package-types.cjs",
+    "build": "node init && npx tsc -p tsconfig.cjs.json && npx tsc -p tsconfig.esm.json && node ../../scripts/write-package-types.cjs",
     "test": "vitest run",
     "test:watch": "vitest",
     "prepublishOnly": "npm run build"
